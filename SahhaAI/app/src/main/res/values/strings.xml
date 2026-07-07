@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sahha AI</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add_meal">Add Meal</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Home Screen -->
+    <string name="home_greeting">Welcome back!</string>
+    <string name="calories_consumed">Calories Consumed</string>
+    <string name="calories_remaining">Remaining</string>
+    <string name="meals_today">Meals Today</string>
+    <string name="daily_goal">Daily Goal</string>
+    
+    <!-- Add Meal Screen -->
+    <string name="add_meal_title">Add New Meal</string>
+    <string name="meal_name_hint">Meal Name</string>
+    <string name="calories_hint">Calories</string>
+    <string name="protein_hint">Protein (g)</string>
+    <string name="carbs_hint">Carbs (g)</string>
+    <string name="fat_hint">Fat (g)</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_gallery">Choose from Gallery</string>
+    <string name="save_meal">Save Meal</string>
+    <string name="analyze_with_ai">Analyze with AI</string>
+    
+    <!-- History Screen -->
+    <string name="history_title">Meal History</string>
+    <string name="no_meals_yet">No meals yet</string>
+    <string name="start_tracking">Start tracking your meals</string>
+    <string name="delete_meal">Delete</string>
+    
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="your_name">Your Name</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="target_calories">Target Calories</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="settings_saved">Settings saved successfully</string>
+    
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="saved">Saved</string>
+    
+    <!-- Food Database -->
+    <string name="food_couscous">Couscous</string>
+    <string name="food_tajine">Tajine</string>
+    <string name="food_harira">Harira</string>
+    <string name="food_msemen">Msemen</string>
+    <string name="food_baghrir">Baghrir</string>
+    <string name="food_chebakia">Chebakia</string>
+    <string name="food_pastilla">Pastilla</string>
+    <string name="food_shawarma">Shawarma</string>
+    <string name="food_kabsa">Kabsa</string>
+    <string name="food_mansaf">Mansaf</string>
+    <string name="food_falafel">Falafel</string>
+    <string name="food_hummus">Hummus</string>
+    <string name="food_kunafa">Kunafa</string>
+    
+    <!-- AI Detection -->
+    <string name="ai_detected">AI Detected</string>
+    <string name="confidence">Confidence</string>
+</resources>
